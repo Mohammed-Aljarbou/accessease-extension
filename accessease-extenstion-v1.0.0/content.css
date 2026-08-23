@@ -1,0 +1,96 @@
+/* Dyslexia-friendly styles */
+body.accessease-dyslexia-mode,
+body.accessease-dyslexia-mode * {
+  font-family: 'OpenDyslexic', 'Comic Sans MS', Arial, sans-serif !important;
+  letter-spacing: 0.12em !important;
+  word-spacing: 0.16em !important;
+  line-height: 1.8 !important;
+  font-style: normal !important;
+}
+
+body.accessease-dyslexia-mode em,
+body.accessease-dyslexia-mode i,
+body.accessease-dyslexia-mode cite {
+  font-style: normal !important;
+  text-decoration: underline;
+}
+
+/* Font Type Styles */
+body.accessease-font-arial,
+body.accessease-font-arial * {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+body.accessease-font-verdana,
+body.accessease-font-verdana * {
+  font-family: Verdana, Geneva, sans-serif !important;
+}
+
+body.accessease-font-georgia,
+body.accessease-font-georgia * {
+  font-family: Georgia, serif !important;
+}
+
+body.accessease-font-times,
+body.accessease-font-times * {
+  font-family: 'Times New Roman', Times, serif !important;
+}
+
+body.accessease-font-courier,
+body.accessease-font-courier * {
+  font-family: 'Courier New', Courier, monospace !important;
+}
+
+body.accessease-font-comic,
+body.accessease-font-comic * {
+  font-family: 'Comic Sans MS', cursive, sans-serif !important;
+}
+
+body.accessease-font-opendyslexic,
+body.accessease-font-opendyslexic * {
+  font-family: 'OpenDyslexic', 'Comic Sans MS', Arial, sans-serif !important;
+}
+
+/* Color Blind Filters */
+body.accessease-protanopia {
+  filter: url('#protanopia-filter');
+}
+
+body.accessease-deuteranopia {
+  filter: url('#deuteranopia-filter');
+}
+
+body.accessease-tritanopia {
+  filter: url('#tritanopia-filter');
+}
+
+body.accessease-monochromacy {
+  filter: grayscale(100%);
+}
+
+/* Font size adjustment */
+body.accessease-font-adjust * {
+  /* Font size will be set dynamically via inline styles */
+}
+
+/* Selection highlight for TTS */
+.accessease-tts-highlight {
+  background-color: rgba(255, 255, 0, 0.3) !important;
+}
+
+/* Dark Mode */
+body.accessease-dark {
+  background: #121212 !important;
+  color: #e0e0e0 !important;
+}
+
+body.accessease-dark * {
+  background-color: transparent !important;
+  color: #e0e0e0 !important;
+  border-color: #555 !important;
+}
+
+body.accessease-dark img,
+body.accessease-dark video {
+  filter: brightness(0.8) contrast(1.2) !important;
+}
